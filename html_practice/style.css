@@ -1,0 +1,368 @@
+/* Makes sizing easier */
+* {
+  box-sizing: border-box;
+}
+
+/* Main page styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: black;
+  background-color: white;
+}
+
+/* Removes underlines from links */
+a {
+  text-decoration: none;
+  color: black;
+}
+
+/* --------------------
+   FDIC Banner
+-------------------- */
+
+.fdic-banner {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid lightgray;
+  font-size: 13px;
+}
+
+.fdic-logo {
+  color: darkblue;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+/* --------------------
+   Navigation
+-------------------- */
+
+.main-header {
+  display: flex;
+  align-items: center;
+  padding: 20px 12%;
+  border-bottom: 1px solid lightgray;
+  background-color: white;
+}
+
+.logo {
+  color: darkblue;
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 40px;
+}
+
+.logo span {
+  color: red;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 25px;
+  flex: 1;
+}
+
+.desktop-nav a {
+  font-size: 14px;
+}
+
+.desktop-nav a:hover {
+  color: #0076a8;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-actions button {
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
+
+/* --------------------
+   Login Section
+-------------------- */
+
+.login-section {
+  background-color: #f3f3f3;
+  padding: 20px 12%;
+}
+
+.login-form {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  width: 270px;
+}
+
+.input-group label {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border: 1px solid gray;
+  padding: 8px;
+}
+
+.input-wrapper span {
+  margin-right: 8px;
+}
+
+.input-wrapper input {
+  width: 100%;
+  border: none;
+  outline: none;
+}
+
+.remember-option {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.small-link {
+  color: #0076a8;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.login-actions {
+  display: flex;
+  flex-direction: column;
+  width: 170px;
+  padding-top: 18px;
+}
+
+.sign-in-button {
+  padding: 10px;
+  border: none;
+  background-color: #0076a8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.sign-in-button:hover {
+  background-color: #005c82;
+}
+
+.demo-message {
+  text-align: center;
+  color: darkred;
+  font-size: 13px;
+}
+
+/* --------------------
+   Hero Section
+-------------------- */
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 480px;
+  padding: 50px 13%;
+  background-color: #dff5ff;
+}
+
+.hero-content {
+  width: 420px;
+  padding: 40px;
+  background-color: white;
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.hero-content h1 {
+  font-size: 40px;
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+.hero-description {
+  font-size: 17px;
+  margin-bottom: 35px;
+}
+
+.primary-button {
+  display: inline-block;
+  padding: 14px 20px;
+  background-color: #0076a8;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.primary-button:hover {
+  background-color: #005c82;
+}
+
+/* --------------------
+   Credit Card Area
+-------------------- */
+
+.cards-display {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 600px;
+}
+
+.credit-card {
+  width: 230px;
+  height: 135px;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 3px 3px 8px gray;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chip {
+  width: 38px;
+  height: 28px;
+  background-color: silver;
+  border-radius: 5px;
+}
+
+.card-brand {
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.card-silver {
+  background-color: gray;
+}
+
+.card-dark-blue {
+  background-color: #001b33;
+}
+
+.card-blue {
+  background-color: #002d62;
+}
+
+.card-orange {
+  background-color: #b84727;
+}
+
+.card-black {
+  background-color: #17202a;
+}
+
+.card-navy {
+  background-color: #004b76;
+}
+
+/* --------------------
+   Topics Section
+-------------------- */
+
+.topics-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  border-bottom: 1px solid lightgray;
+}
+
+.topic-heading {
+  font-weight: bold;
+}
+
+.topic {
+  padding: 15px 25px;
+  font-weight: bold;
+}
+
+.topic.active {
+  background-color: #0084b8;
+  color: white;
+  border-radius: 25px;
+}
+
+/* --------------------
+   Help Button
+-------------------- */
+
+.floating-help {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+
+  width: 55px;
+  height: 55px;
+
+  border: none;
+  border-radius: 50%;
+  background-color: white;
+  color: #0076a8;
+  box-shadow: 2px 2px 8px gray;
+
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* --------------------
+   Smaller Screens
+-------------------- */
+
+@media screen and (max-width: 800px) {
+  .main-header {
+    padding: 20px;
+  }
+
+  .desktop-nav {
+    display: none;
+  }
+
+  .login-form {
+    flex-direction: column;
+  }
+
+  .input-group,
+  .login-actions {
+    width: 100%;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .cards-display {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .topics-section {
+    flex-direction: column;
+  }
+}

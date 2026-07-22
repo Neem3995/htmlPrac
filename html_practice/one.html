@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./app.js" defer></script>
+
+  <title>Capital Demo</title>
+</head>
+
+<body>
+  <!-- FDIC Banner -->
+  <div class="fdic-banner">
+    <span class="fdic-logo">FDIC</span>
+    <span>FDIC-Insured - Backed by the full faith and credit of the U.S. Government</span>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="main-header">
+    <a href="#" class="logo">Capital<span>Demo</span></a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#">Credit Cards</a>
+      <a href="#">Checking & Savings</a>
+      <a href="#">Auto</a>
+      <a href="#">Business</a>
+      <a href="#">Commercial</a>
+      <a href="#">Benefits & Tools</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" aria-label="Search">⌕</button>
+      <button type="button" aria-label="Help">?</button>
+      <button type="button" aria-label="Locations">⌖</button>
+      <a href="#">♙ Sign In</a>
+    </div>
+  </header>
+
+  <!-- Mock Sign-In Section -->
+  <section class="login-section">
+    <form id="demo-login-form" class="login-form">
+      <div class="input-group">
+        <label for="username">Username</label>
+
+        <div class="input-wrapper">
+          <span aria-hidden="true">♙</span>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            autocomplete="off"
+            placeholder="Demo only"
+          />
+        </div>
+
+        <label class="remember-option">
+          <input type="checkbox" />
+          Remember me
+          <span class="information-icon">i</span>
+        </label>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+
+        <div class="input-wrapper">
+          <span aria-hidden="true">▣</span>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="off"
+            placeholder="Demo only"
+          />
+        </div>
+
+        <a href="#" class="small-link">Forgot username or password?</a>
+      </div>
+
+      <div class="login-actions">
+        <button class="sign-in-button" type="submit">Sign in</button>
+        <a href="#" class="small-link">Set up online access</a>
+      </div>
+    </form>
+
+    <p id="demo-message" class="demo-message" role="status"></p>
+  </section>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero-section">
+      <div class="hero-content">
+        <p class="eyebrow">SEE IF YOU'RE PRE-APPROVED</p>
+
+        <h1>Take charge of your credit</h1>
+
+        <p class="hero-description">
+          Find the right card for you, anytime.
+        </p>
+
+        <a href="#" class="primary-button">Get started</a>
+      </div>
+
+      <!-- CSS-created credit cards -->
+      <div class="cards-display" aria-hidden="true">
+        <div class="credit-card card-silver">
+          <div class="chip"></div>
+          <span class="card-brand">QUICKSILVER</span>
+        </div>
+
+        <div class="credit-card card-dark-blue">
+          <div class="chip"></div>
+          <span class="card-brand">VENTURE X</span>
+        </div>
+
+        <div class="credit-card card-blue">
+          <div class="chip"></div>
+          <span class="card-brand">VENTURE</span>
+        </div>
+
+        <div class="credit-card card-orange">
+          <div class="chip"></div>
+          <span class="card-brand">SAVOR</span>
+        </div>
+
+        <div class="credit-card card-black">
+          <div class="chip"></div>
+          <span class="card-brand">PLATINUM</span>
+        </div>
+
+        <div class="credit-card card-navy">
+          <div class="chip"></div>
+          <span class="card-brand">VENTURE ONE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topics Navigation -->
+    <section class="topics-section">
+      <div class="topic-heading">
+        <strong>CHOOSE A TOPIC</strong>
+        <span>→</span>
+      </div>
+
+      <a href="#" class="topic active">
+        <span>♡</span>
+        Meet Capital Demo
+      </a>
+
+      <a href="#" class="topic">
+        <span>▣</span>
+        Financial wellness
+      </a>
+
+      <a href="#" class="topic">
+        <span>✧</span>
+        Built-in benefits
+      </a>
+    </section>
+  </main>
+
+  <button class="floating-help" type="button" aria-label="Open help">
+    ⚑
+  </button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
